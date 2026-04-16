@@ -1,0 +1,26 @@
+# --- Archivos generados por el proyecto ---
+# Ignora el PDF que genera el script para que no se suba al repositorio
+Presupuesto.pdf
+
+# --- Python ---
+# Archivos de caché que genera Python al ejecutarse
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Entornos Virtuales ---
+# Si usas un entorno virtual (muy recomendado con pip), esta carpeta no debe subirse
+venv/
+env/
+.env/
+
+# --- Archivos de Sistema ---
+# Ignora archivos temporales de Windows o macOS
+.DS_Store
+Thumbs.db
+
+# --- Distribución ---
+# Si en el futuro empaquetas tu código
+dist/
+build/
+*.egg-info/
